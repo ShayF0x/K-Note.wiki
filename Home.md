@@ -6,4 +6,5 @@ K-Note est une application android téléchargable depuis github qui vous permet
 # Interface
 
 <u>Home:</u>
-<img src="[drawing.jpg](https://github.com/ShayF0x/K-Note/blob/master/github_resources/screen_home.jpg)" alt="application home" width="200"/>
+
+<img src="https://github.com/ShayF0x/K-Note/blob/master/github_resources/screen_home.jpg" alt="application home" width="200"/>
