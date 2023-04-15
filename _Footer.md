@@ -1,0 +1,1 @@
+[Home](https://github.com/ShayF0x/K-Note/wiki) | [Recettes](https://github.com/ShayF0x/K-Note/wiki/Recettes) | [Tags](https://github.com/ShayF0x/K-Note/wiki/Tags) | [Aide](https://github.com/ShayF0x/K-Note/wiki/Aide) | GNU General Public License v3.0. [Documentation terms of use](https://github.com/ShayF0x/K-Note/blob/master/LICENCE).
