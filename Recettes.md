@@ -1,4 +1,5 @@
 # Création de recette
+Afin de créer une recette il vous suffit de cliquer sur le cercle jaune en bas à droite du menu principal.
 
 # Suppression de recette
 
